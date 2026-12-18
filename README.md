@@ -1,7 +1,7 @@
 # Bé Tô Màu 🎨
 
 Trò chơi tô màu cho bé 5–6 tuổi, dùng Apple Pencil hoặc ngón tay trên iPad.
-26 hình hoạt hình (kỳ lân, nàng tiên cá, mèo, thỏ, khủng long, lâu đài…), bút cầu vồng, bút lấp lánh, đổ màu, tem dán, chế độ tô trong nét.
+36 hình hoạt hình (kỳ lân, nàng tiên cá, mèo, thỏ, khủng long, lâu đài, xe cứu hỏa, người máy…), bút cầu vồng, bút lấp lánh, đổ màu, tem dán, chế độ tô trong nét.
 
 ## Chơi
 Mở trang GitHub Pages của kho này bằng Safari trên iPad, bấm **Chia sẻ → Thêm vào Màn hình chính**.

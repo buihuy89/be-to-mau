@@ -1,1 +1,15 @@
-# be-to-mau
+# Bé Tô Màu 🎨
+
+Trò chơi tô màu cho bé 5–6 tuổi, dùng Apple Pencil hoặc ngón tay trên iPad.
+26 hình hoạt hình (kỳ lân, nàng tiên cá, mèo, thỏ, khủng long, lâu đài…), bút cầu vồng, bút lấp lánh, đổ màu, tem dán, chế độ tô trong nét.
+
+## Chơi
+Mở trang GitHub Pages của kho này bằng Safari trên iPad, bấm **Chia sẻ → Thêm vào Màn hình chính**.
+Sau lần mở đầu tiên game chạy được cả khi không có mạng.
+
+## Cấu trúc
+- `index.html` – game (một file, đã gắn sẵn font)
+- `manifest.webmanifest`, `sw.js`, `icon-*.png` – để cài như app và chạy offline
+- `src/` – mã nguồn tách file (hình vẽ SVG trong `art*.js`, logic trong `app.js`)
+
+Khi sửa game, nhớ đổi `VERSION` trong `sw.js` để máy tải bản mới.

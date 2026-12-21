@@ -1,15 +1,10 @@
-# Bé Tô Màu 🎨
+# Bé Tô Màu (đã chuyển)
 
-Trò chơi tô màu cho bé 5–6 tuổi, dùng Apple Pencil hoặc ngón tay trên iPad.
-36 hình hoạt hình (kỳ lân, nàng tiên cá, mèo, thỏ, khủng long, lâu đài, xe cứu hỏa, người máy…), bút cầu vồng, bút lấp lánh, đổ màu, tem dán, chế độ tô trong nét.
+Game đã chuyển về **Sân chơi của bé**:
 
-## Chơi
-Mở trang GitHub Pages của kho này bằng Safari trên iPad, bấm **Chia sẻ → Thêm vào Màn hình chính**.
-Sau lần mở đầu tiên game chạy được cả khi không có mạng.
+- Chơi: https://buihuy89.github.io/home/be-to-mau/
+- Mã nguồn: repo [buihuy89/home](https://github.com/buihuy89/home), thư mục `be-to-mau/`
 
-## Cấu trúc
-- `index.html` – game (một file, đã gắn sẵn font)
-- `manifest.webmanifest`, `sw.js`, `icon-*.png` – để cài như app và chạy offline
-- `src/` – mã nguồn tách file (hình vẽ SVG trong `art*.js`, logic trong `app.js`)
-
-Khi sửa game, nhớ đổi `VERSION` trong `sw.js` để máy tải bản mới.
+Trang https://buihuy89.github.io/be-to-mau/ giờ chỉ tự chuyển sang địa chỉ mới, để link cũ và icon đã cài trên iPad vẫn dùng được.
+Tranh bé đã tô vẫn còn, vì địa chỉ mới cùng tên miền `buihuy89.github.io`.
+Mã game cũ vẫn có trong lịch sử của repo này.
